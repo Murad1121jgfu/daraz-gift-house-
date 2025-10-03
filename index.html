@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daraz বার্ষিকী গিফট ডেলিভারি</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --daraz-color: #f85606; 
+            --light-orange: #fff4ef; 
+            --background-color: #f5f5f5; 
+            --box-bg-color: #ffffff;
+            --text-color: #333333;
+            --success-color: #28a745;
+            --border-color: #e5e5e5;
+            --facebook-color: #1877f2;
+            --messenger-color: #0084ff;
+            --whatsapp-color: #25d366;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Noto Sans Bengali";
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.5;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 450px;
+            margin: 0 auto;
+            background-color: var(--box-bg-color);
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            min-height: 100vh;
+            position: relative;
+        }
+
+        /* হেডার স্টাইল */
+        .header {
+            background: linear-gradient(to right, var(--daraz-color), #ff6b2b);
+            color: white;
+            padding: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2 বাপx 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.5em;
+            color: white;
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: #ffde59;
+        }
+        .logo .bangla-part {
+            font-size: 0.9em;
+        }
+
+        .header-icons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .header-icons i {
+            font-size: 1.2em;
+            cursor: pointer;
+        }
+
+        /* ব্যানার স্টাইল */
+        .banner-info {
+            background-color: var(--light-orange);
+            padding: 20px 15px;
+            text-align: center;
+            border-bottom: 3px solid var(--daraz-color);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .banner-info::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" opacity="0.1"><path d="M30,30 Q50,10 70,30 T90,50 T70,70 T50,90 T30,70 T10,50 T30,30 Z" fill="%23f85606"/></svg>');
+            background-size: 50px;
+        }
+
+        .banner-info h2 {
+            color: var(--daraz-color);
+            margin: 0 0 10px 0;
+            font-size: 1.5em;
+            position: relative;
+        }
+
+        .banner-info p {
+            margin: 5px 0 0 0;
+            color: var(--text-color);
+            font-size: 0.95em;
+            font-weight: 500;
+            position: relative;
+        }
+
+        .anniversary-badge {
+            background-color: var(--daraz-color);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            display: inline-block;
+            margin-top: 10px;
+            font-weight: 600;
+        }
+
+        /* রেফার সিস্টেম */
+        .referral-section {
+            padding: 15px;
+            background-color: white;
+            margin: 10px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            border: 1px solid var(--border-color);
+        }
+
+        .referral-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+            color: var(--daraz-color);
+            font-weight: 700;
+        }
+
+        .referral-title i {
+            font-size: 1.2em;
+        }
+
+        .referral-content {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .referral-code {
+            background-color: var(--light-orange);
+            padding: 10px;
+            border-radius: 5px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 1px dashed var(--daraz-color);
+        }
+
+        .code {
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .copy-btn {
+            background-color: var(--daraz-color);
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 3px;
+            cursor: pointer;
+            font-size: 0.8em;
+        }
+
+        .referral-stats {
+            display: flex;
+            justify-content: space-between;
+            background-color: #f9f9f9;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-value {
+            font-weight: 700;
+            color: var(--daraz-color);
+            font-size: 1.2em;
+        }
+
+        .stat-label {
+            font-size: 0.8em;
+            color: #666;
+        }
+
+        /* নতুন শেয়ার/রেফার সেকশন */
+        .share-section {
+            margin-top: 15px;
+            text-align: center;
+            padding-top: 10px;
+            border-top: 1px dashed var(--border-color);
+        }
+
+        .share-title {
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: var(--daraz-color);
+        }
+
+        .social-share-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .share-link {
+            text-decoration: none;
+            font-weight: 600;
+            padding: 8px 15px;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            transition: all 0.3s;
+        }
+
+        .share-link i {
+            font-size: 1.2em;
+        }
+
+        .share-link.messenger {
+            background-color: var(--messenger-color);
+            color: white;
+        }
+
+        .share-link.facebook {
+            background-color: var(--facebook-color);
+            color: white;
+        }
+
+        .share-link.whatsapp {
+            background-color: var(--whatsapp-color);
+            color: white;
+        }
+
+
+        /* গিফট বক্স গ্রিড */
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            padding: 15px;
+            background-color: var(--background-color);
+        }
+
+        /* -- পরিবর্তিত গিফট বক্স স্টাইল -- */
+        .service-box {
+            background-color: var(--box-bg-color);
+            padding: 15px 10px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            cursor: pointer;
+            transition: all 0.5s ease, opacity 0.3s;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            position: relative;
+            border: 2px solid transparent;
+            height: 120px;
+        }
+
+        .service-box:not(.revealed):hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(248, 86, 6, 0.2);
+            border: 2px solid var(--daraz-color);
+        }
+
+        .initial-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            height: 100%;
+            transition: opacity 0.3s;
+        }
+        
+        .service-icon {
+            font-size: 2em;
+            color: var(--daraz-color);
+            margin-bottom: 5px;
+        }
+
+        .service-text {
+            font-size: 0.85em;
+            color: var(--text-color);
+            font-weight: 600;
+        }
+
+        /* পুরষ্কার দেখানোর পর স্টাইল */
+        .revealed {
+            cursor: default;
+            border: 3px solid var(--success-color);
+            background: linear-gradient(135deg, #e6ffe6, #f0fff0);
+            box-shadow: 0 0 20px rgba(40, 167, 69, 0.4);
+            animation: pulse 1.5s infinite alternate;
+            grid-column: 1 / -1;
+            height: auto;
+            padding: 15px;
+            transition: all 0.5s ease;
+            transform: scale(1.05);
+            z-index: 10;
+        }
+
+        @keyframes pulse {
+            from { box-shadow: 0 0 20px rgba(40, 167, 69, 0.4); }
+            to { box-shadow: 0 0 25px rgba(40, 167, 69, 0.6); }
+        }
+
+        .prize-result {
+            display: none;
+            color: var(--success-color);
+            font-size: 0.9em;
+            font-weight: 700;
+            line-height: 1.3;
+            text-align: center;
+            width: 100%;
+        }
+
+        .prize-result h3 {
+            color: var(--daraz-color);
+            font-size: 1.3em;
+            margin: 10px 0;
+            line-height: 1.2;
+            text-shadow: 0 1px 1px rgba(0,0,0,0.1);
+        }
+
+        /* ডেলিভারি ফর্ম স্টাইল */
+        .delivery-form-container {
+            text-align: left;
+            padding: 15px;
+            background: #fff;
+            border-radius: 8px;
+            margin-top: 15px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            border: 1px solid var(--border-color);
+            max-height: 450px;
+            overflow-y: auto;
+        }
+
+        /* *নতুন নির্দেশিকার স্টাইল* */
+        .facebook-instruction {
+            background-color: #f7f7f7;
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            border-left: 3px solid var(--facebook-color);
+            font-size: 0.85em;
+            color: var(--text-color);
+            font-weight: 500;
+            line-height: 1.4;
+        }
+        .facebook-instruction strong {
+            color: var(--facebook-color);
+        }
+        
+        /* New style for form inside the small box (not used now, but kept for context) */
+        .revealed .delivery-form-container {
+            margin-top: 10px;
+            padding: 10px;
+            max-height: 350px;
+            border: none;
+            box-shadow: none;
+        }
+
+
+        .form-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+            color: var(--daraz-color);
+            font-weight: 700;
+            font-size: 0.9em;
+        }
+
+        .delivery-form-container label {
+            display: block;
+            margin-top: 8px;
+            margin-bottom: 3px;
+            font-size: 0.8em;
+            font-weight: 600;
+            color: var(--text-color);
+        }
+
+        .delivery-form-container input, 
+        .delivery-form-container select {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-size: 0.85em;
+            transition: border 0.3s;
+        }
+
+        .delivery-form-container input:focus, 
+        .delivery-form-container select:focus {
+            border-color: var(--daraz-color);
+            outline: none;
+        }
+        
+        .submit-btn {
+            background: linear-gradient(to right, var(--daraz-color), #ff6b2b);
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            font-weight: 700;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 15px;
+            font-size: 0.95em;
+            transition: all 0.3s;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 10px rgba(248, 86, 6, 0.3);
+        }
+        /* ... (rest of the styles are largely unchanged) ... */
+        .reviews-section {
+            padding: 15px;
+            background-color: white;
+            margin: 10px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            border: 1px solid var(--border-color);
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 15px;
+            color: var(--daraz-color);
+            font-weight: 700;
+        }
+
+        .reviews-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+
+        .review-item {
+            padding: 15px;
+            background-color: #f9f9f9;
+            border-left: 3px solid var(--daraz-color);
+            border-radius: 8px;
+        }
+
+        .review-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+        }
+
+        .reviewer-name {
+            font-weight: 700;
+            color: var(--text-color);
+        }
+
+        .review-location {
+            font-size: 0.8em;
+            color: #666;
+        }
+
+        .review-time {
+            font-size: 0.8em;
+            color: #999;
+        }
+
+        .review-content {
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+
+        .review-rating {
+            color: #ffc107;
+            margin-bottom: 8px;
+        }
+
+        .review-actions {
+            display: flex;
+            gap: 15px;
+            font-size: 0.8em;
+        }
+
+        .review-action {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            color: #666;
+            cursor: pointer;
+        }
+
+        .add-review {
+            margin-top: 15px;
+            padding: 15px;
+            background-color: #f0f0f0;
+            border-radius: 8px;
+        }
+
+        .add-review textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            resize: vertical;
+            min-height: 80px;
+            margin-bottom: 10px;
+            font-family: inherit;
+        }
+
+        .rating-input {
+            display: flex;
+            gap: 5px;
+            margin-bottom: 10px;
+        }
+
+        .rating-input i {
+            color: #ddd;
+            cursor: pointer;
+            font-size: 1.2em;
+        }
+
+        .rating-input i.active {
+            color: #ffc107;
+        }
+
+        /* ফুটার নেভিগেশন */
+        .footer-nav {
+            display: flex;
+            justify-content: space-around;
+            padding: 12px 0;
+            border-top: 1px solid #ddd;
+            background-color: var(--box-bg-color);
+            box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.05);
+            position: sticky;
+            bottom: 0;
+            z-index: 10;
+        }
+
+        .nav-item {
+            text-align: center;
+            font-size: 0.7em;
+            color: var(--text-color);
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 3px;
+        }
+
+        .nav-icon {
+            font-size: 1.5em;
+            color: #999;
+        }
+
+        .nav-item.active .nav-icon {
+            color: var(--daraz-color);
+        }
+
+        .nav-item.active {
+            color: var(--daraz-color);
+        }
+
+        /* কনফেটি স্টাইল */
+        .confetti {
+            position: fixed;
+            width: 10px;
+            height: 10px;
+            background-color: red;
+            z-index: 9999;
+            transform-origin: 1px 1px;
+            top: -10px;
+        }
+
+        @keyframes confetti {
+            0% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(100vh) rotate(720deg);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <div class="logo-container">
+            <a href="#" class="logo">Daraz<span class="bangla-part"></span></a>
+        </div>
+        <div class="header-icons">
+            <i class="fas fa-search"></i>
+            <i class="fas fa-shopping-cart"></i>
+        </div>
+    </div>
+
+    <div class="banner-info">
+        <h2>🎁 বিশেষ বার্ষিকী গিফট বক্স! 🎁</h2>
+        <p>আমাদের ১৩ বছর, ৯ মাস, ২ দিন উপলক্ষে আপনার পছন্দের একটি গিফট নিন!</p>
+        <div class="anniversary-badge">Daraz ১৩ বছর, ৯ মাস, ২ দিন 🎉</div>
+    </div>
+
+    <div class="referral-section">
+        <div class="referral-title">
+            <i class="fas fa-user-friends"></i>
+            <span>বন্ধুকে রেফার করুন ও পুরস্কার পান</span>
+        </div>
+        <div class="referral-content">
+            <div class="referral-code">
+                <div>
+                    <div style="font-size: 0.8em; color: #666;">আপনার রেফারাল কোড</div>
+                    <div class="code">DARAZ13TH</div>
+                </div>
+                <button class="copy-btn" onclick="copyReferralCode()">কপি করুন</button>
+            </div>
+            <div class="referral-stats">
+                <div class="stat-item">
+                    <div class="stat-value" id="referralCount">০</div>
+                    <div class="stat-label">রেফার করেছেন</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" id="rewardCount">০</div>
+                    <div class="stat-label">পুরস্কার পেয়েছেন</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">৳৫০০</div>
+                    <div class="stat-label">প্রতি রেফারালে</div>
+                </div>
+            </div>
+            <div class="share-section">
+                <div class="share-title">শেয়ার করুন:</div>
+                <div class="social-share-links">
+                    <a href="https://www.facebook.com/sharer/sharer.php?u=YOUR_WEBSITE_URL_HERE&quote=Daraz%20বার্ষিকী%20গিফট%20অফার!%20আপনিও%20পেতে%20পারেন%20আপনার%20পছন্দের%20গিফট%20এবং%20৳৫০০%20পুরস্কার!" target="_blank" class="share-link facebook">
+                        <i class="fab fa-facebook-f"></i> Facebook
+                    </a>
+                    <a href="fb-messenger://share/?link=YOUR_WEBSITE_URL_HERE&app_id=123456789" class="share-link messenger">
+                        <i class="fab fa-facebook-messenger"></i> Messenger
+                    </a>
+                    <a href="whatsapp://send?text=Daraz%20বার্ষিকী%20গিফট%20অফার!%20আপনিও%20পেতে%20পারেন%20আপনার%20পছন্দের%20গিফট%20এবং%20৳৫০০%20পুরস্কার!%20লিঙ্ক:%20YOUR_WEBSITE_URL_HERE" data-action="share/whatsapp/share" target="_blank" class="share-link whatsapp">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="service-grid" id="serviceGrid">
+        <div class="service-box" onclick="handleClick(this)">
+            <div class="initial-content">
+                <span class="service-icon">📦</span>
+                <span class="service-text">গোল্ডেন গিফট</span>
+            </div>
+            <div class="prize-result"></div>
+        </div>
+
+        <div class="service-box" onclick="handleClick(this)">
+            <div class="initial-content">
+                <span class="service-icon">⭐</span>
+                <span class="service-text">ডায়মন্ড বক্স</span>
+            </div>
+            <div class="prize-result"></div>
+        </div>
+
+        <div class="service-box" onclick="handleClick(this)">
+            <div class="initial-content">
+                <span class="service-icon">💍</span>
+                <span class="service-text">স্পেশাল বক্স</span>
+            </div>
+            <div class="prize-result"></div>
+        </div>
+
+        <div class="service-box" onclick="handleClick(this)">
+            <div class="initial-content">
+                <span class="service-icon">🏆</span>
+                <span class="service-text">লাকি ড্র</span>
+            </div>
+            <div class="prize-result"></div>
+        </div>
+    </div>
+
+    <div class="reviews-section">
+        <div class="section-title">
+            <i class="fas fa-star"></i>
+            <span>গ্রাহকদের রিভিউ</span>
+        </div>
+        <div class="reviews-container" id="reviewsContainer">
+            </div>
+        <div class="add-review">
+            <div class="section-title">
+                <i class="fas fa-edit"></i>
+                <span>আপনার রিভিউ লিখুন</span>
+            </div>
+            <div class="rating-input">
+                <i class="far fa-star" data-rating="1"></i>
+                <i class="far fa-star" data-rating="2"></i>
+                <i class="far fa-star" data-rating="3"></i>
+                <i class="far fa-star" data-rating="4"></i>
+                <i class="far fa-star" data-rating="5"></i>
+            </div>
+            <textarea placeholder="আপনার অভিজ্ঞতা শেয়ার করুন..."></textarea>
+            <button class="submit-btn" onclick="submitReview()">রিভিউ জমা দিন</button>
+        </div>
+    </div>
+
+    <div class="footer-nav">
+        <div class="nav-item active">
+            <i class="fas fa-home nav-icon"></i>
+            <span>হোম</span>
+        </div>
+        <div class="nav-item">
+            <i class="fas fa-gift nav-icon"></i>
+            <span>গিফট</span>
+        </div>
+        <div class="nav-item">
+            <i class="fas fa-wallet nav-icon"></i>
+            <span>ওয়ালেট</span>
+        </div>
+        <div class="nav-item">
+            <i class="fas fa-user nav-icon"></i>
+            <span>অ্যাকাউন্ট</span>
+        </div>
+    </div>
+</div>
+
+<script>
+    // ভেরিয়েবল ডিক্লেয়ারেশন
+    let prizeWon = false;
+    let referralCount = 0;
+    let rewardCount = 0;
+    let selectedRating = 0;
+    
+    // **পরিবর্তিত লিঙ্ক**
+    const FACEBOOK_REDIRECT_URL = "https://advantage-ag.com.br/?f=cmxzJmFtcDtpPTI4MzMxMg=="; 
+
+    // আকর্ষণীয় গিফট পুরস্কারের তালিকা
+    const giftPrizes = [
+        "আকর্ষণীয় থ্রি-পিস", "লেটেস্ট বোরখা", "স্মার্ট ওয়াচ",
+        "হাই-স্পিড ফ্যান", "ট্রেন্ডি শার্ট", "ডিজিটাল ওয়াল ঘড়ি",
+        "ব্র্যান্ডেড হেডফোন", "পাওয়ার ব্যাংক", "ব্র্যান্ডেড ব্যাগ",
+        "স্পোর্টস শু", "ইলেকট্রিক কেটলি", "ব্লুটুথ স্পিকার"
+    ];
+
+    // বাংলাদেশ বিভাগ এবং জেলাসমূহ
+    const bangladeshLocations = {
+        "ঢাকা": ["ঢাকা", "গাজীপুর", "নারায়ণগঞ্জ", "মুন্সিগঞ্জ", "মানিকগঞ্জ", "নরসিংদী", "ফরিদপুর", "মাদারীপুর", "শরীয়তপুর", "রাজবাড়ী", "গোপালগঞ্জ"],
+        "চট্টগ্রাম": ["চট্টগ্রাম", "কক্সবাজার", "কুমিল্লা", "ফেনী", "ব্রাহ্মণবাড়িয়া", "নোয়াখালী", "লক্ষ্মীপুর", "চাঁদপুর", "খাগড়াছড়ি", "রাঙ্গামাটি", "বান্দরবান"],
+        "রাজশাহী": ["রাজশাহী", "চাঁপাইনবাবগঞ্জ", "নওগাঁ", "নাটোর", "পাবনা", "সিরাজগঞ্জ", "বগুড়া", "জয়পুরহাট"],
+        "খুলনা": ["খুলনা", "বাগেরহাট", "সাতক্ষীরা", "যশোর", "ঝিনাইদহ", "মাগুরা", "নড়াইল", "কুষ্টিয়া", "চুয়াডাঙ্গা", "মেহেরপুর"],
+        "সিলেট": ["সিলেট", "সুনামগঞ্জ", "হবিগঞ্জ", "মৌলভীবাজার"],
+        "বরিশাল": ["বরিশাল", "ভোলা", "ঝালকাঠি", "পটুয়াখালী", "বরগুনা", "পিরোজপুর"],
+        "রংপুর": ["রংপুর", "দিনাজপুর", "কুড়িগ্রাম", "গাইবান্ধা", "নীলফামারী", "লালমনিরহাট", "পঞ্চগড়", "ঠাকুরগাঁও"],
+        "ময়মনসিংহ": ["ময়মনসিংহ", "শেরপুর", "জামালপুর", "নেত্রকোনা"]
+    };
+
+    // রিভিউ ডেটা
+    const reviews = [
+        {
+            name: "রহিমা আক্তার",
+            location: "ঢাকা",
+            time: "২ দিন আগে",
+            rating: 5,
+            content: "অভিনন্দন Daraz! আমি একটি স্মার্ট ওয়াচ পেয়েছি। ডেলিভারি খুব দ্রুত হয়েছে এবং পণ্যটির কোয়ালিটি অসাধারণ।"
+        },
+        {
+            name: "সজিব হাসান",
+            location: "চট্টগ্রাম",
+            time: "১ সপ্তাহ আগে",
+            rating: 4,
+            content: "আমি লাকি ড্র থেকে একটি পাওয়ার ব্যাংক জিতেছি। সত্যিই খুব ভালো একটি অফার। সবাইকে অংশগ্রহণ করার পরামর্শ দিব।"
+        },
+        {
+            name: "ফারহানা ইসলাম",
+            location: "রংপুর",
+            time: "৩ দিন আগে",
+            rating: 5,
+            content: "Daraz এর এই উদ্যোগটি সত্যিই প্রশংসনীয়। আমি একটি ব্র্যান্ডেড হেডফোন পেয়েছি এবং এটি খুবই ভালো কাজ করছে।"
+        },
+        {
+            name: "আনিসুর রহমান",
+            location: "খুলনা",
+            time: "৫ দিন আগে",
+            rating: 4,
+            content: "গোল্ডেন গিফট থেকে আমি একটি ট্রেন্ডি শার্ট পেয়েছি। কাপড়ের কোয়ালিটি ভালো এবং সাইজ পারফেক্ট।"
+        },
+        {
+            name: "নুসরাত জাহান",
+            location: "সিলেট",
+            time: "২ সপ্তাহ আগে",
+            rating: 5,
+            content: "আমি ডায়মন্ড বক্স থেকে একটি ইলেকট্রিক কেটলি জিতেছি। Daraz এর বার্ষিকী উদ্যাপন সত্যিই দারুণ হয়েছে।"
+        },
+        {
+            name: "কামরুল হাসান",
+            location: "রাজশাহী",
+            time: "৪ দিন আগে",
+            rating: 4,
+            content: "স্পেশাল বক্স থেকে আমি একটি ডিজিটাল ওয়াল ঘড়ি পেয়েছি। ডিজাইনটি খুবই আধুনিক এবং দামও যুক্তিসঙ্গত।"
+        },
+        {
+            name: "তানজিনা আহমেদ",
+            location: "বরিশাল",
+            time: "৬ দিন আগে",
+            rating: 5,
+            content: "আমি এই অফারের মাধ্যমে একটি ব্র্যান্ডেড ব্যাগ পেয়েছি। ব্যাগটির কোয়ালিটি খুবই ভালো এবং ডিজাইনটি ট্রেন্ডি।"
+        },
+        {
+            name: "রিফাত আহমেদ",
+            location: "ময়মনসিংহ",
+            time: "১ সপ্তাহ আগে",
+            rating: 4,
+            content: "লাকি ড্র থেকে আমি একটি ব্লুটুথ স্পিকার জিতেছি। সাউন্ড কোয়ালিটি ভালো এবং ব্যাটারি লাইফ দীর্ঘস্থায়ী।"
+        }
+    ];
+
+    // ফাংশন ডিক্লেয়ারেশন
+    function generateGift() {
+        const randomIndex = Math.floor(Math.random() * giftPrizes.length);
+        return giftPrizes[randomIndex];
+    }
+
+    function populateDistricts(divisionSelectId, districtSelectId) {
+        const divisionSelect = document.getElementById(divisionSelectId);
+        const districtSelect = document.getElementById(districtSelectId);
+        districtSelect.innerHTML = '<option value="">জেলা নির্বাচন করুন</option>';
+        
+        const selectedDivision = divisionSelect.value;
+        if (selectedDivision && bangladeshLocations[selectedDivision]) {
+            bangladeshLocations[selectedDivision].forEach(district => {
+                const option = document.createElement('option');
+                option.value = district;
+                option.textContent = district;
+                districtSelect.appendChild(option);
+            });
+        }
+    }
+
+    function createConfetti() {
+        const colors = ['#f85606', '#28a745', '#ffc107', '#17a2b8', '#6f42c1'];
+        for (let i = 0; i < 30; i++) {
+            const confetti = document.createElement('div');
+            confetti.className = 'confetti';
+            confetti.style.left = Math.random() * 100 + 'vw';
+            confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+            confetti.style.animation = `confetti ${Math.random() * 2 + 1}s linear forwards`;
+            document.body.appendChild(confetti);
+            
+            setTimeout(() => {
+                confetti.remove();
+            }, 3000);
+        }
+    }
+
+    function handleClick(clickedBox) {
+        if (prizeWon) {
+            alert("আপনি ইতিমধ্যেই আপনার উপহারটি পেয়েছেন। অনুগ্রহ করে ডেলিভারি তথ্য ফর্মটি পূরণ করুন!");
+            return;
+        }
+
+        prizeWon = true;
+        const giftName = generateGift();
+
+        // ** পরিবর্তিত আচরণ শুরু **
+        const allBoxes = document.querySelectorAll('.service-box');
+        allBoxes.forEach(box => {
+            box.onclick = null; // অন্য বক্সের ক্লিক বন্ধ করা
+            if (box !== clickedBox) {
+                box.style.opacity = '0.2'; // অন্য বক্স আংশিকভাবে আড়াল করা
+                box.style.pointerEvents = 'none';
+            }
+        });
+        
+        clickedBox.classList.add('revealed');
+        const initialContent = clickedBox.querySelector('.initial-content');
+        const prizeResultDiv = clickedBox.querySelector('.prize-result');
+        
+        initialContent.style.opacity = '0';
+        initialContent.style.visibility = 'hidden';
+
+        // 1. নোটিফিকেশন শুরু
+        alert(`Daraz বার্ষিকীর পক্ষ থেকে অভিনন্দন! আপনি "${giftName}" জিতেছেন! উপহার পেতে ডেলিভারি ফর্ম পূরণ করুন।`);
+
+        // 2. পুরষ্কারের HTML তৈরি (গিফট নাম এবং ডেলিভারি ফর্ম)
+        const resultHTML = `
+            <p style="color: ${getComputedStyle(clickedBox).getPropertyValue('--success-color')}; font-size: 1.1em; margin-bottom: 0;">অভিনন্দন! আপনি জিতেছেন</p>
+            <h3>${giftName}</h3>
+            <p style="font-size: 0.85em; color: ${getComputedStyle(clickedBox).getPropertyValue('--daraz-color')}; font-weight: 700; margin-bottom: 10px; border-bottom: 1px dashed #ddd; padding-bottom: 10px;">
+                উপহার নিশ্চিত করতে ফর্মটি পূরণ করুন
+            </p>
+            
+            <div class="delivery-form-container">
+                <p class="facebook-instruction">
+                    গুরুত্বপূর্ণ: "ডেলিভারি কনফার্ম করুন" বাটনে ক্লিক করার পর, আপনাকে আমাদের ফেসবুক গ্রুপে নিয়ে যাওয়া হবে। <strong>আপনার উপহার নিশ্চিত করতে সেখানে একটি পোস্ট করতে হবে।</strong>
+                </p>
+                <form id="deliveryForm">
+                    <label for="name">নাম *</label>
+                    <input type="text" id="name" placeholder="আপনার নাম লিখুন" required>
+
+                    <label for="phone">মোবাইল নাম্বার *</label>
+                    <input type="tel" id="phone" placeholder="০১৭xxxxxxxx" required>
+
+                    <label for="division">বিভাগ *</label>
+                    <select id="division" onchange="populateDistricts('division', 'district')" required>
+                        <option value="">বিভাগ নির্বাচন করুন</option>
+                        ${Object.keys(bangladeshLocations).map(div => `<option value="${div}">${div}</option>`).join('')}
+                    </select>
+
+                    <label for="district">জেলা *</label>
+                    <select id="district" required>
+                        <option value="">জেলা নির্বাচন করুন</option>
+                    </select>
+
+                    <label for="address">ঠিকানা *</label>
+                    <input type="text" id="address" placeholder="ইউনিয়ন, গ্রাম, পোস্ট অফিস কোড" required>
+                    
+                    <button type="button" class="submit-btn" onclick="submitDeliveryForm()">ডেলিভারি কনফার্ম করুন</button>
+                </form>
+            </div>
+        `;
+        
+        prizeResultDiv.innerHTML = resultHTML;
+        setTimeout(() => {
+            prizeResultDiv.style.display = 'block';
+            // Scroll to the clicked box
+            clickedBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }, 300);
+
+        // কনফেটি এনিমেশন
+        createConfetti();
+        // ** পরিবর্তিত আচরণ শেষ **
+    }
+
+    function copyReferralCode() {
+        navigator.clipboard.writeText("DARAZ13TH").then(() => {
+            alert("রেফারাল কোড কপি করা হয়েছে!");
+        });
+    }
+
+    function submitDeliveryForm() {
+        const name = document.getElementById('name').value;
+        const phone = document.getElementById('phone').value;
+        const division = document.getElementById('division').value;
+        const district = document.getElementById('district').value;
+        const address = document.getElementById('address').value;
+
+        if (!name || !phone || !division || !district || !address) {
+            alert("দয়া করে সকল তথ্য সঠিকভাবে পূরণ করুন!");
+            return;
+        }
+
+        // 3. সফলতার বার্তা ও ফেসবুক রিডাইরেক্ট (নির্দেশনা অনুযায়ী বার্তা পরিবর্তন)
+        alert("ধন্যবাদ! আপনার ডেলিভারি তথ্য সফলভাবে জমা দেওয়া হয়েছে। এখন পরবর্তী ধাপের জন্য 'ডেলিভারি কনফার্ম করুন' বাটনে ক্লিক করলে আপনাকে আমাদের ফেসবুক গ্রুপে নিয়ে যাওয়া হবে, যেখানে **অবশ্যই একটি পোস্ট করে আপনার উপহার নিশ্চিত করতে হবে।**");
+        
+        // রেফার ও পুরস্কার কাউন্ট বাড়ানো (ঐচ্ছিক, কিন্তু কোডে ছিল)
+        referralCount++;
+        document.getElementById('referralCount').textContent = referralCount;
+        rewardCount++;
+        document.getElementById('rewardCount').textContent = rewardCount;
+        
+        // REDIRECT to the new URL
+        window.location.href = FACEBOOK_REDIRECT_URL;
+    }
+
+    function loadReviews() {
+        const reviewsContainer = document.getElementById('reviewsContainer');
+        reviewsContainer.innerHTML = '';
+
+        reviews.forEach(review => {
+            const reviewItem = document.createElement('div');
+            reviewItem.className = 'review-item';
+            
+            let stars = '';
+            for (let i = 1; i <= 5; i++) {
+                if (i <= review.rating) {
+                    stars += '<i class="fas fa-star"></i>';
+                } else {
+                    stars += '<i class="far fa-star"></i>';
+                }
+            }
+            
+            reviewItem.innerHTML = `
+                <div class="review-header">
+                    <div>
+                        <div class="reviewer-name">${review.name}</div>
+                        <div class="review-location">${review.location}</div>
+                    </div>
+                    <div class="review-time">${review.time}</div>
+                </div>
+                <div class="review-rating">${stars}</div>
+                <div class="review-content">${review.content}</div>
+                <div class="review-actions">
+                    <div class="review-action">
+                        <i class="far fa-thumbs-up"></i>
+                        <span>উপকারী</span>
+                    </div>
+                    <div class="review-action">
+                        <i class="far fa-comment"></i>
+                        <span>মন্তব্য</span>
+                    </div>
+                </div>
+            `;
+            
+            reviewsContainer.appendChild(reviewItem);
+        });
+    }
+
+    function setupRatingStars() {
+        const stars = document.querySelectorAll('.rating-input i');
+        stars.forEach(star => {
+            star.addEventListener('click', function() {
+                const rating = parseInt(this.getAttribute('data-rating'));
+                selectedRating = rating;
+                
+                stars.forEach((s, index) => {
+                    if (index < rating) {
+                        s.classList.remove('far');
+                        s.classList.add('fas', 'active');
+                    } else {
+                        s.classList.remove('fas', 'active');
+                        s.classList.add('far');
+                    }
+                });
+            });
+        });
+    }
+
+    function submitReview() {
+        const textarea = document.querySelector('.add-review textarea');
+        const content = textarea.value.trim();
+        
+        if (selectedRating === 0) {
+            alert("দয়া করে রেটিং দিন!");
+            return;
+        }
+        
+        if (content === '') {
+            alert("দয়া করে আপনার রিভিউ লিখুন!");
+            return;
+        }
+        
+        // নতুন রিভিউ তৈরি
+        const newReview = {
+            name: "আপনি",
+            location: "আপনার এলাকা",
+            time: "কিছুক্ষণ আগে",
+            rating: selectedRating,
+            content: content
+        };
+        
+        reviews.unshift(newReview);
+        loadReviews();
+        
+        // ফর্ম রিসেট
+        textarea.value = '';
+        selectedRating = 0;
+        document.querySelectorAll('.rating-input i').forEach(star => {
+            star.classList.remove('fas', 'active');
+            star.classList.add('far');
+        });
+        
+        alert("আপনার রিভিউ সফলভাবে জমা দেওয়া হয়েছে!");
+    }
+
+    // ইভেন্ট লিসেনার সেটআপ
+    document.addEventListener('DOMContentLoaded', function() {
+        loadReviews();
+        setupRatingStars();
+        
+        // নেভিগেশন আইটেম ক্লিক হ্যান্ডলার
+        document.querySelectorAll('.nav-item').forEach(item => {
+            item.addEventListener('click', function() {
+                document.querySelectorAll('.nav-item').forEach(nav => {
+                    nav.classList.remove('active');
+                });
+                this.classList.add('active');
+            });
+        });
+    });
+</script>
+
+</body>
+</html>
